@@ -1,0 +1,753 @@
+source,relation,target
+doc_1,MENTIONS,Anh Bui
+doc_1,MENTIONS,Briefing September
+doc_1,MENTIONS,Evaluating
+doc_1,MENTIONS,Metropolitan
+doc_1,MENTIONS,Nic Lutsey Download The
+doc_1,MENTIONS,Peter Slowik
+doc_1,MENTIONS,Sep
+doc_1,MENTIONS,States
+doc_1,MENTIONS,U.S.
+doc_1,MENTIONS,ZEV
+doc_2,MENTIONS,Analysts
+doc_2,MENTIONS,BMW
+doc_2,MENTIONS,Electric
+doc_2,MENTIONS,However
+doc_2,MENTIONS,In Q1
+doc_2,MENTIONS,January
+doc_2,MENTIONS,Kelley Blue Book
+doc_2,MENTIONS,More
+doc_2,MENTIONS,Tesla
+doc_2,MENTIONS,U.S.
+doc_3,MENTIONS,All-electric
+doc_3,MENTIONS,Clean Cities
+doc_3,MENTIONS,Communities
+doc_3,MENTIONS,EVs
+doc_3,MENTIONS,Electric
+doc_3,MENTIONS,FuelEconomy.gov
+doc_3,MENTIONS,HEVs
+doc_3,MENTIONS,PHEVs
+doc_3,MENTIONS,U.S.
+doc_3,MENTIONS,Using
+doc_4,MENTIONS,EIA
+doc_4,MENTIONS,Electric Power Monthly
+doc_4,MENTIONS,Electricity
+doc_4,MENTIONS,Energy
+doc_4,MENTIONS,Estimated U.S. Consumption
+doc_4,MENTIONS,Financial
+doc_4,MENTIONS,Light-Duty Electric Vehicle Types
+doc_4,MENTIONS,Maps
+doc_4,MENTIONS,Menu Crude
+doc_4,MENTIONS,U.S. Energy Information Administration
+doc_5,MENTIONS,BEV
+doc_5,MENTIONS,But
+doc_5,MENTIONS,China
+doc_5,MENTIONS,Citi
+doc_5,MENTIONS,Citi Research
+doc_5,MENTIONS,Citigroup
+doc_5,MENTIONS,Citigroup Inc. No
+doc_5,MENTIONS,Europe
+doc_5,MENTIONS,Source
+doc_5,MENTIONS,U.S. EV
+doc_6,MENTIONS,Billion
+doc_6,MENTIONS,EDF
+doc_6,MENTIONS,Environmental Defense Fund
+doc_6,MENTIONS,Grown
+doc_6,MENTIONS,Inflation Reduction Act
+doc_6,MENTIONS,March
+doc_6,MENTIONS,Recent EV
+doc_6,MENTIONS,U.S.
+doc_6,MENTIONS,U.S. Electric Vehicle Investments Have
+doc_6,MENTIONS,WSP
+doc_7,MENTIONS,American
+doc_7,MENTIONS,BYD
+doc_7,MENTIONS,China
+doc_7,MENTIONS,Chinese
+doc_7,MENTIONS,Chinese EV
+doc_7,MENTIONS,EVs
+doc_7,MENTIONS,Europe
+doc_7,MENTIONS,Most
+doc_7,MENTIONS,NIO
+doc_7,MENTIONS,Tesla
+doc_8,MENTIONS,DOE
+doc_8,MENTIONS,Department
+doc_8,MENTIONS,EPA
+doc_8,MENTIONS,EVs
+doc_8,MENTIONS,Electric
+doc_8,MENTIONS,Energy
+doc_8,MENTIONS,GHGs
+doc_8,MENTIONS,Myth
+doc_8,MENTIONS,PHEV
+doc_8,MENTIONS,U.S.
+doc_9,MENTIONS,COVID-19
+doc_9,MENTIONS,China
+doc_9,MENTIONS,Deloitte
+doc_9,MENTIONS,EVs
+doc_9,MENTIONS,Europe
+doc_9,MENTIONS,ICE
+doc_9,MENTIONS,June
+doc_9,MENTIONS,OEMs
+doc_9,MENTIONS,United Kingdom
+doc_9,MENTIONS,View
+doc_10,MENTIONS,AFDC
+doc_10,MENTIONS,BloombergNEF
+doc_10,MENTIONS,BloombergNEF Source
+doc_10,MENTIONS,China. Source
+doc_10,MENTIONS,EVCIPA
+doc_10,MENTIONS,EVs
+doc_10,MENTIONS,Eco-Movement
+doc_10,MENTIONS,Growth
+doc_10,MENTIONS,Manufacturing
+doc_10,MENTIONS,Source
+doc_11,MENTIONS,Ethernet-only
+doc_11,MENTIONS,Form
+doc_11,MENTIONS,GAAP
+doc_11,MENTIONS,Hopper
+doc_11,MENTIONS,June
+doc_11,MENTIONS,NASDAQ
+doc_11,MENTIONS,NVDA
+doc_11,MENTIONS,NVIDIA
+doc_11,MENTIONS,SEC
+doc_11,MENTIONS,These
+doc_11,QUERY_TOPIC,Financial
+doc_12,MENTIONS,Additionally
+doc_12,MENTIONS,Cash
+doc_12,MENTIONS,Fair
+doc_12,MENTIONS,GAAP
+doc_12,MENTIONS,If Polestar
+doc_12,MENTIONS,Listing
+doc_12,MENTIONS,Other
+doc_12,MENTIONS,Polestar
+doc_12,MENTIONS,September
+doc_12,MENTIONS,Total
+doc_12,QUERY_TOPIC,Financial
+doc_13,MENTIONS,EVs
+doc_13,MENTIONS,North America
+doc_13,MENTIONS,October
+doc_13,MENTIONS,PRNewswire
+doc_13,MENTIONS,September
+doc_13,MENTIONS,VFS
+doc_13,MENTIONS,Vietnam
+doc_13,MENTIONS,VinFast
+doc_13,MENTIONS,VinFast Auto
+doc_13,MENTIONS,Vingroup
+doc_13,QUERY_TOPIC,Financial
+doc_14,MENTIONS,Amounts
+doc_14,MENTIONS,December
+doc_14,MENTIONS,GAAP
+doc_14,MENTIONS,March
+doc_14,MENTIONS,Net
+doc_14,MENTIONS,Non-GAAP
+doc_14,MENTIONS,RMB
+doc_14,MENTIONS,Total
+doc_14,MENTIONS,U.S.
+doc_14,MENTIONS,ZEEKR
+doc_14,QUERY_TOPIC,Financial
+doc_15,MENTIONS,BYD
+doc_15,MENTIONS,CNY
+doc_15,MENTIONS,China
+doc_15,MENTIONS,Chinese
+doc_15,MENTIONS,EVs
+doc_15,MENTIONS,However
+doc_15,MENTIONS,IEA
+doc_15,MENTIONS,Over
+doc_15,MENTIONS,Tesla
+doc_15,MENTIONS,USD
+doc_15,QUERY_TOPIC,Financial
+doc_16,MENTIONS,Annual General Meeting
+doc_16,MENTIONS,Board
+doc_16,MENTIONS,Management
+doc_16,MENTIONS,Mercedes-Benz
+doc_16,MENTIONS,Mercedes-Benz Cars
+doc_16,MENTIONS,Mercedes-Benz Vans
+doc_16,MENTIONS,PDF
+doc_16,MENTIONS,Return
+doc_16,MENTIONS,Supervisory Board
+doc_16,MENTIONS,Taxes
+doc_16,QUERY_TOPIC,Financial
+doc_17,MENTIONS,All
+doc_17,MENTIONS,Clean Cities
+doc_17,MENTIONS,Communities
+doc_17,MENTIONS,EVs
+doc_17,MENTIONS,FuelEconomy.gov
+doc_17,MENTIONS,HEVs
+doc_17,MENTIONS,PHEVs
+doc_17,MENTIONS,U.S.
+doc_17,MENTIONS,United States.
+doc_17,MENTIONS,Using
+doc_17,QUERY_TOPIC,Financial
+doc_18,MENTIONS,BEV
+doc_18,MENTIONS,Commentary
+doc_18,MENTIONS,Data
+doc_18,MENTIONS,EVs
+doc_18,MENTIONS,Electric
+doc_18,MENTIONS,Flagship
+doc_18,MENTIONS,Global
+doc_18,MENTIONS,May
+doc_18,MENTIONS,News
+doc_18,MENTIONS,October
+doc_18,QUERY_TOPIC,Financial
+doc_19,MENTIONS,EVs
+doc_19,MENTIONS,GAAP
+doc_19,MENTIONS,Non-GAAP
+doc_19,MENTIONS,Powered
+doc_19,MENTIONS,REE
+doc_19,MENTIONS,REE Automotive
+doc_19,MENTIONS,REEcorner
+doc_19,MENTIONS,REEcornerTM
+doc_19,MENTIONS,Tier
+doc_19,MENTIONS,U.S.
+doc_19,QUERY_TOPIC,Financial
+doc_20,MENTIONS,California
+doc_20,MENTIONS,Coolidge
+doc_20,MENTIONS,GAAP
+doc_20,MENTIONS,HYLA
+doc_20,MENTIONS,May
+doc_20,MENTIONS,Nikola
+doc_20,MENTIONS,North American
+doc_20,MENTIONS,Phase
+doc_20,MENTIONS,Tre
+doc_20,MENTIONS,Voltera
+doc_20,QUERY_TOPIC,Financial
+doc_21,MENTIONS,CADSI
+doc_21,MENTIONS,Cox Automotive
+doc_21,MENTIONS,Cox Automotive Dealer Sentiment Index
+doc_21,MENTIONS,Despite
+doc_21,MENTIONS,No.
+doc_21,MENTIONS,Political Climate
+doc_21,MENTIONS,Still
+doc_21,MENTIONS,The Q2
+doc_21,MENTIONS,U.S.
+doc_21,MENTIONS,While
+doc_21,QUERY_TOPIC,Investor
+doc_22,MENTIONS,Build
+doc_22,MENTIONS,Chinese
+doc_22,MENTIONS,Chinese-linked
+doc_22,MENTIONS,Complete
+doc_22,MENTIONS,Hangzhou-based
+doc_22,MENTIONS,Investor
+doc_22,MENTIONS,Make
+doc_22,MENTIONS,US China
+doc_22,MENTIONS,US IPO May
+doc_22,MENTIONS,Zeekr
+doc_23,MENTIONS,CADSI
+doc_23,MENTIONS,Cox Automotive
+doc_23,MENTIONS,Cox Automotive Dealer Sentiment Index
+doc_23,MENTIONS,Dealer
+doc_23,MENTIONS,Franchised
+doc_23,MENTIONS,Limited Inventory
+doc_23,MENTIONS,No.
+doc_23,MENTIONS,Political Climate
+doc_23,MENTIONS,The Q3
+doc_23,MENTIONS,U.S.
+doc_23,QUERY_TOPIC,Investor
+doc_24,MENTIONS,Additionally
+doc_24,MENTIONS,Biden
+doc_24,MENTIONS,Dot Com
+doc_24,MENTIONS,Federal Reserve
+doc_24,MENTIONS,IPO
+doc_24,MENTIONS,Over
+doc_24,MENTIONS,Robinhood
+doc_24,MENTIONS,SPACs
+doc_24,MENTIONS,Tesla
+doc_24,MENTIONS,The EV
+doc_24,QUERY_TOPIC,Investor
+doc_25,MENTIONS,April
+doc_25,MENTIONS,Article
+doc_25,MENTIONS,China
+doc_25,MENTIONS,Chinese
+doc_25,MENTIONS,EVs
+doc_25,MENTIONS,IRA
+doc_25,MENTIONS,Jul
+doc_25,MENTIONS,NEVs
+doc_25,MENTIONS,These
+doc_25,MENTIONS,US-China
+doc_25,QUERY_TOPIC,Investor
+doc_26,MENTIONS,China
+doc_26,MENTIONS,Despite
+doc_26,MENTIONS,EVs
+doc_26,MENTIONS,However
+doc_26,MENTIONS,ICE
+doc_26,MENTIONS,IRA
+doc_26,MENTIONS,KARS
+doc_26,MENTIONS,LFP
+doc_26,MENTIONS,NAV
+doc_26,MENTIONS,Retrieved
+doc_26,QUERY_TOPIC,Investor
+doc_27,MENTIONS,ChargeX
+doc_27,MENTIONS,EVSE
+doc_27,MENTIONS,EVWG
+doc_27,MENTIONS,Energy
+doc_27,MENTIONS,Investor
+doc_27,MENTIONS,Joint Office
+doc_27,MENTIONS,NEVI
+doc_27,MENTIONS,Public
+doc_27,MENTIONS,The Joint Office
+doc_27,MENTIONS,Through
+doc_28,MENTIONS,COVID-19
+doc_28,MENTIONS,China
+doc_28,MENTIONS,Deloitte
+doc_28,MENTIONS,EVs
+doc_28,MENTIONS,Europe
+doc_28,MENTIONS,ICE
+doc_28,MENTIONS,June
+doc_28,MENTIONS,OEMs
+doc_28,MENTIONS,United Kingdom
+doc_28,MENTIONS,View
+doc_28,QUERY_TOPIC,Investor
+doc_29,MENTIONS,ChargeX
+doc_29,MENTIONS,EVSE
+doc_29,MENTIONS,EVWG
+doc_29,MENTIONS,Energy
+doc_29,MENTIONS,Investor
+doc_29,MENTIONS,Joint Office
+doc_29,MENTIONS,NEVI
+doc_29,MENTIONS,Public
+doc_29,MENTIONS,The Joint Office
+doc_29,MENTIONS,Through
+doc_30,MENTIONS,Cox Automotive
+doc_30,MENTIONS,EVs
+doc_30,MENTIONS,However
+doc_30,MENTIONS,ICE
+doc_30,MENTIONS,January
+doc_30,MENTIONS,Kelley Blue Book
+doc_30,MENTIONS,Level
+doc_30,MENTIONS,Tesla
+doc_30,MENTIONS,U.S.
+doc_30,MENTIONS,USD
+doc_30,QUERY_TOPIC,Investor
+doc_31,MENTIONS,Biden
+doc_31,MENTIONS,EcoPro BM
+doc_31,MENTIONS,Electric Vehicles
+doc_31,MENTIONS,Green New Deal. He
+doc_31,MENTIONS,Jan.
+doc_31,MENTIONS,Market Sentiment
+doc_31,MENTIONS,President Trump
+doc_31,MENTIONS,Trends
+doc_31,MENTIONS,Trump Reverses Course
+doc_31,MENTIONS,U.S. President Donald Trump
+doc_32,MENTIONS,BEV
+doc_32,MENTIONS,But
+doc_32,MENTIONS,China
+doc_32,MENTIONS,Citi
+doc_32,MENTIONS,Citi Research
+doc_32,MENTIONS,Citigroup
+doc_32,MENTIONS,Citigroup Inc. No
+doc_32,MENTIONS,Europe
+doc_32,MENTIONS,Source
+doc_32,MENTIONS,U.S. EV
+doc_32,QUERY_TOPIC,Trends
+doc_33,MENTIONS,BEV
+doc_33,MENTIONS,China
+doc_33,MENTIONS,EVs
+doc_33,MENTIONS,Europe
+doc_33,MENTIONS,However
+doc_33,MENTIONS,IDTechEx
+doc_33,MENTIONS,Materials
+doc_33,MENTIONS,PHEV
+doc_33,MENTIONS,Scenario Forecasting Spreadsheet
+doc_33,MENTIONS,Source
+doc_33,QUERY_TOPIC,Trends
+doc_34,MENTIONS,Dealers
+doc_34,MENTIONS,Doug Eroh
+doc_34,MENTIONS,Economic
+doc_34,MENTIONS,Electric
+doc_34,MENTIONS,Franchised
+doc_34,MENTIONS,Hyundai
+doc_34,MENTIONS,Japan
+doc_34,MENTIONS,Longo Toyota
+doc_34,MENTIONS,Political
+doc_34,MENTIONS,Read More Record
+doc_34,QUERY_TOPIC,Trends
+doc_35,MENTIONS,Americans
+doc_35,MENTIONS,But
+doc_35,MENTIONS,Despite
+doc_35,MENTIONS,EVs
+doc_35,MENTIONS,Krear
+doc_35,MENTIONS,Nunes
+doc_35,MENTIONS,The EV
+doc_35,MENTIONS,There
+doc_35,MENTIONS,They
+doc_35,MENTIONS,Watch
+doc_35,QUERY_TOPIC,Trends
+doc_36,MENTIONS,Alliance
+doc_36,MENTIONS,Automotive Innovation
+doc_36,MENTIONS,EVs
+doc_36,MENTIONS,Figure
+doc_36,MENTIONS,Light-duty EV
+doc_36,MENTIONS,Most
+doc_36,MENTIONS,September
+doc_36,MENTIONS,Source
+doc_36,MENTIONS,U.S.
+doc_36,MENTIONS,U.S. EV
+doc_36,QUERY_TOPIC,Trends
+doc_37,MENTIONS,Despite
+doc_37,MENTIONS,Listen
+doc_37,MENTIONS,Nationwide
+doc_37,MENTIONS,Nationwide Market Insights
+doc_37,MENTIONS,Products
+doc_37,MENTIONS,U.S.
+doc_37,MENTIONS,UAW
+doc_37,MENTIONS,What
+doc_37,MENTIONS,When
+doc_37,MENTIONS,While
+doc_37,QUERY_TOPIC,Trends
+doc_38,MENTIONS,American
+doc_38,MENTIONS,Biden
+doc_38,MENTIONS,But
+doc_38,MENTIONS,EVs
+doc_38,MENTIONS,January
+doc_38,MENTIONS,Republican
+doc_38,MENTIONS,See All
+doc_38,MENTIONS,That
+doc_38,MENTIONS,Trump
+doc_38,MENTIONS,While
+doc_38,QUERY_TOPIC,Trends
+doc_39,MENTIONS,According
+doc_39,MENTIONS,EVs
+doc_39,MENTIONS,EVs. The
+doc_39,MENTIONS,Germany
+doc_39,MENTIONS,Here
+doc_39,MENTIONS,In Germany
+doc_39,MENTIONS,Kantar
+doc_39,MENTIONS,Meanwhile
+doc_39,MENTIONS,Northeast
+doc_39,MENTIONS,Singapore
+doc_39,QUERY_TOPIC,Trends
+doc_40,MENTIONS,But
+doc_40,MENTIONS,China
+doc_40,MENTIONS,EVs
+doc_40,MENTIONS,EVs. In
+doc_40,MENTIONS,Goldman Sachs
+doc_40,MENTIONS,HEV
+doc_40,MENTIONS,HEVs
+doc_40,MENTIONS,PHEVs
+doc_40,MENTIONS,Sales
+doc_40,MENTIONS,What
+doc_40,QUERY_TOPIC,Trends
+doc_41,MENTIONS,California
+doc_41,MENTIONS,D.C.
+doc_41,MENTIONS,IRA
+doc_41,MENTIONS,Over
+doc_41,MENTIONS,SEIA
+doc_41,MENTIONS,Solar
+doc_41,MENTIONS,Texas
+doc_41,MENTIONS,U.S.
+doc_41,MENTIONS,While
+doc_41,MENTIONS,Wood Mackenzie Power
+doc_41,QUERY_TOPIC,Region-specific
+doc_42,MENTIONS,According
+doc_42,MENTIONS,Beijing
+doc_42,MENTIONS,Biden
+doc_42,MENTIONS,China
+doc_42,MENTIONS,Chinese
+doc_42,MENTIONS,Day
+doc_42,MENTIONS,May
+doc_42,MENTIONS,November
+doc_42,MENTIONS,Taiwan
+doc_42,MENTIONS,US-China
+doc_42,QUERY_TOPIC,Region-specific
+doc_43,MENTIONS,April
+doc_43,MENTIONS,BYD
+doc_43,MENTIONS,China
+doc_43,MENTIONS,Chinese
+doc_43,MENTIONS,Chinese EV
+doc_43,MENTIONS,EVs
+doc_43,MENTIONS,Ibid.
+doc_43,MENTIONS,R&D
+doc_43,MENTIONS,Tesla
+doc_43,MENTIONS,U.S.
+doc_43,QUERY_TOPIC,Region-specific
+doc_44,MENTIONS,About
+doc_44,MENTIONS,Americans
+doc_44,MENTIONS,Democrats
+doc_44,MENTIONS,EVs
+doc_44,MENTIONS,June
+doc_44,MENTIONS,May
+doc_44,MENTIONS,Pew Research Center
+doc_44,MENTIONS,Republicans
+doc_44,MENTIONS,Some
+doc_44,MENTIONS,U.S.
+doc_44,QUERY_TOPIC,Region-specific
+doc_45,MENTIONS,American
+doc_45,MENTIONS,Continue
+doc_45,MENTIONS,Cookie Policy.
+doc_45,MENTIONS,Cookie Policy. New
+doc_45,MENTIONS,Join
+doc_45,MENTIONS,LinkedIn
+doc_45,MENTIONS,New
+doc_45,MENTIONS,Privacy Policy
+doc_45,MENTIONS,Rob
+doc_45,MENTIONS,User Agreement
+doc_45,QUERY_TOPIC,Region-specific
+doc_46,MENTIONS,Available
+doc_46,MENTIONS,EIA
+doc_46,MENTIONS,Energy
+doc_46,MENTIONS,MER
+doc_46,MENTIONS,Maps
+doc_46,MENTIONS,Region-specific
+doc_46,MENTIONS,Total Energy Monthly Data
+doc_46,MENTIONS,Transportation
+doc_46,MENTIONS,U.S. Energy Information Administration
+doc_46,MENTIONS,What
+doc_47,MENTIONS,ATLANTA
+doc_47,MENTIONS,CADSI
+doc_47,MENTIONS,Cox Automotive
+doc_47,MENTIONS,Cox Automotive Dealer Sentiment Index
+doc_47,MENTIONS,However
+doc_47,MENTIONS,June
+doc_47,MENTIONS,No.
+doc_47,MENTIONS,Political Climate
+doc_47,MENTIONS,U.S.
+doc_47,MENTIONS,While
+doc_47,QUERY_TOPIC,Region-specific
+doc_48,MENTIONS,CPOs
+doc_48,MENTIONS,Charge
+doc_48,MENTIONS,EVSE
+doc_48,MENTIONS,EVs
+doc_48,MENTIONS,Level
+doc_48,MENTIONS,Menu Menu Menu Menu Menu
+doc_48,MENTIONS,Pedestal
+doc_48,MENTIONS,Possible
+doc_48,MENTIONS,PwC
+doc_48,MENTIONS,While
+doc_48,QUERY_TOPIC,Region-specific
+doc_49,MENTIONS,Brexit
+doc_49,MENTIONS,COVID-19
+doc_49,MENTIONS,England
+doc_49,MENTIONS,Fig
+doc_49,MENTIONS,GDP
+doc_49,MENTIONS,However
+doc_49,MENTIONS,Please
+doc_49,MENTIONS,Reviewer
+doc_49,MENTIONS,Wales
+doc_49,MENTIONS,Yes
+doc_49,QUERY_TOPIC,Region-specific
+doc_50,MENTIONS,Ascent
+doc_50,MENTIONS,CapHeight
+doc_50,MENTIONS,Filter
+doc_50,MENTIONS,FlateDecode
+doc_50,MENTIONS,GoTo
+doc_50,MENTIONS,Length
+doc_50,MENTIONS,Normal
+doc_50,MENTIONS,Subtype
+doc_50,MENTIONS,Type
+doc_50,MENTIONS,XYZ
+doc_50,QUERY_TOPIC,Region-specific
+doc_51,MENTIONS,Additionally
+doc_51,MENTIONS,China
+doc_51,MENTIONS,Chinese
+doc_51,MENTIONS,Despite
+doc_51,MENTIONS,Europe
+doc_51,MENTIONS,However
+doc_51,MENTIONS,India
+doc_51,MENTIONS,Japan
+doc_51,MENTIONS,Mexico
+doc_51,MENTIONS,U.S.
+doc_51,QUERY_TOPIC,Electric
+doc_52,MENTIONS,BlackRock
+doc_52,MENTIONS,CFA Learn
+doc_52,MENTIONS,Daniel Prince
+doc_52,MENTIONS,ETF
+doc_52,MENTIONS,ETFs
+doc_52,MENTIONS,Jun
+doc_52,MENTIONS,Karen Veraa-Perry
+doc_52,MENTIONS,Kristy Akullian
+doc_52,MENTIONS,Nov
+doc_52,MENTIONS,Tell
+doc_52,QUERY_TOPIC,Electric
+doc_53,MENTIONS,Change
+doc_53,MENTIONS,Dec.
+doc_53,MENTIONS,Energy
+doc_53,MENTIONS,Europe
+doc_53,MENTIONS,Haworth.
+doc_53,MENTIONS,Not
+doc_53,MENTIONS,Peak
+doc_53,MENTIONS,Peak Price
+doc_53,MENTIONS,S&P
+doc_53,MENTIONS,U.S.
+doc_53,QUERY_TOPIC,Electric
+doc_54,MENTIONS,CO2
+doc_54,MENTIONS,Chapter
+doc_54,MENTIONS,EVs
+doc_54,MENTIONS,Europe
+doc_54,MENTIONS,European
+doc_54,MENTIONS,GHG
+doc_54,MENTIONS,ICE
+doc_54,MENTIONS,See
+doc_54,MENTIONS,The US
+doc_54,MENTIONS,They
+doc_54,QUERY_TOPIC,Electric
+doc_55,MENTIONS,China
+doc_55,MENTIONS,Display
+doc_55,MENTIONS,Electric
+doc_55,MENTIONS,February
+doc_55,MENTIONS,Global
+doc_55,MENTIONS,Haver Analytics
+doc_55,MENTIONS,Historical
+doc_55,MENTIONS,However
+doc_55,MENTIONS,May
+doc_55,MENTIONS,Source
+doc_56,MENTIONS,BNY
+doc_56,MENTIONS,Beijing
+doc_56,MENTIONS,China
+doc_56,MENTIONS,Chinese
+doc_56,MENTIONS,Luzhou Laojiao
+doc_56,MENTIONS,New York Mellon
+doc_56,MENTIONS,The Bank
+doc_56,MENTIONS,Views
+doc_56,MENTIONS,Walter Scott
+doc_56,MENTIONS,Western
+doc_56,QUERY_TOPIC,Electric
+doc_57,MENTIONS,Bloomberg TV
+doc_57,MENTIONS,Chief Investment Officer
+doc_57,MENTIONS,China
+doc_57,MENTIONS,Continue
+doc_57,MENTIONS,Global
+doc_57,MENTIONS,Japan
+doc_57,MENTIONS,LinkedIn
+doc_57,MENTIONS,Privacy Policy
+doc_57,MENTIONS,U.S.
+doc_57,MENTIONS,User Agreement
+doc_57,QUERY_TOPIC,Electric
+doc_58,MENTIONS,Capital Group
+doc_58,MENTIONS,China Statistics Bureau
+doc_58,MENTIONS,FactSet. Earnings
+doc_58,MENTIONS,Federal Reserve Bank
+doc_58,MENTIONS,MBA
+doc_58,MENTIONS,MSCI
+doc_58,MENTIONS,November
+doc_58,MENTIONS,September
+doc_58,MENTIONS,Sources
+doc_58,MENTIONS,St. Louis. As
+doc_58,QUERY_TOPIC,Electric
+doc_59,MENTIONS,Active Management Insights
+doc_59,MENTIONS,Chinese EV
+doc_59,MENTIONS,Commodities
+doc_59,MENTIONS,Deflationary
+doc_59,MENTIONS,Electric
+doc_59,MENTIONS,Japan
+doc_59,MENTIONS,Managers
+doc_59,MENTIONS,October
+doc_59,MENTIONS,Russell Investments
+doc_59,MENTIONS,Russell Investments Oct
+doc_60,MENTIONS,Ascent
+doc_60,MENTIONS,AvgWidth
+doc_60,MENTIONS,CapHeight
+doc_60,MENTIONS,Descent
+doc_60,MENTIONS,Filter
+doc_60,MENTIONS,Flags
+doc_60,MENTIONS,FlateDecode
+doc_60,MENTIONS,FontDescriptor
+doc_60,MENTIONS,Length
+doc_60,MENTIONS,Type
+doc_60,QUERY_TOPIC,Electric
+doc_61,MENTIONS,BYD
+doc_61,MENTIONS,China
+doc_61,MENTIONS,Chinese
+doc_61,MENTIONS,EVs
+doc_61,MENTIONS,Ford
+doc_61,MENTIONS,Model
+doc_61,MENTIONS,Musk
+doc_61,MENTIONS,Tesla
+doc_61,MENTIONS,U.S.
+doc_61,MENTIONS,Volkswagen
+doc_61,QUERY_TOPIC,Reviews
+doc_62,MENTIONS,Although
+doc_62,MENTIONS,EVs
+doc_62,MENTIONS,Even
+doc_62,MENTIONS,High
+doc_62,MENTIONS,ICE
+doc_62,MENTIONS,Moreover
+doc_62,MENTIONS,Reviews
+doc_62,MENTIONS,The EV
+doc_62,MENTIONS,The EV Transition Makes
+doc_62,MENTIONS,U.S.
+doc_63,MENTIONS,But
+doc_63,MENTIONS,China
+doc_63,MENTIONS,Chinese
+doc_63,MENTIONS,EVs
+doc_63,MENTIONS,LFP
+doc_63,MENTIONS,MIT Technology Review
+doc_63,MENTIONS,Tesla
+doc_63,MENTIONS,That
+doc_63,MENTIONS,They
+doc_63,MENTIONS,Toyota
+doc_63,QUERY_TOPIC,Reviews
+doc_64,MENTIONS,BYD
+doc_64,MENTIONS,China
+doc_64,MENTIONS,Chinese
+doc_64,MENTIONS,Chinese EV
+doc_64,MENTIONS,EVs
+doc_64,MENTIONS,However
+doc_64,MENTIONS,NIO
+doc_64,MENTIONS,Tesla
+doc_64,MENTIONS,These
+doc_64,MENTIONS,U.S.
+doc_64,QUERY_TOPIC,Reviews
+doc_65,MENTIONS,American
+doc_65,MENTIONS,BYD
+doc_65,MENTIONS,China
+doc_65,MENTIONS,Chinese
+doc_65,MENTIONS,Chinese EV
+doc_65,MENTIONS,EVs
+doc_65,MENTIONS,Europe
+doc_65,MENTIONS,Most
+doc_65,MENTIONS,NIO
+doc_65,MENTIONS,Tesla
+doc_65,QUERY_TOPIC,Reviews
+doc_66,MENTIONS,April
+doc_66,MENTIONS,BYD
+doc_66,MENTIONS,China
+doc_66,MENTIONS,Chinese
+doc_66,MENTIONS,Chinese EV
+doc_66,MENTIONS,EVs
+doc_66,MENTIONS,Ibid.
+doc_66,MENTIONS,R&D
+doc_66,MENTIONS,Tesla
+doc_66,MENTIONS,U.S.
+doc_66,QUERY_TOPIC,Reviews
+doc_67,MENTIONS,BEV
+doc_67,MENTIONS,BEVs
+doc_67,MENTIONS,Back Back Back Back Back
+doc_67,MENTIONS,China
+doc_67,MENTIONS,Electric Vehicle Sales Review Q2-2024
+doc_67,MENTIONS,European
+doc_67,MENTIONS,ICE
+doc_67,MENTIONS,PHEV
+doc_67,MENTIONS,PHEVs
+doc_67,MENTIONS,PwC
+doc_67,QUERY_TOPIC,Reviews
+doc_68,MENTIONS,Automotive
+doc_68,MENTIONS,Fool.com
+doc_68,MENTIONS,Ford
+doc_68,MENTIONS,Get
+doc_68,MENTIONS,NASDAQ
+doc_68,MENTIONS,NYSE
+doc_68,MENTIONS,Some
+doc_68,MENTIONS,Tesla
+doc_68,MENTIONS,That
+doc_68,MENTIONS,The Motley Fool
+doc_68,QUERY_TOPIC,Reviews
+doc_69,MENTIONS,COVID-19
+doc_69,MENTIONS,China
+doc_69,MENTIONS,Deloitte
+doc_69,MENTIONS,EVs
+doc_69,MENTIONS,Europe
+doc_69,MENTIONS,ICE
+doc_69,MENTIONS,June
+doc_69,MENTIONS,OEMs
+doc_69,MENTIONS,United Kingdom
+doc_69,MENTIONS,View
+doc_69,QUERY_TOPIC,Reviews
+doc_70,MENTIONS,About
+doc_70,MENTIONS,Can
+doc_70,MENTIONS,EVs
+doc_70,MENTIONS,Exhibit
+doc_70,MENTIONS,ICE
+doc_70,MENTIONS,McKinsey
+doc_70,MENTIONS,Morgan Lee
+doc_70,MENTIONS,Shivika Sahdev
+doc_70,MENTIONS,That
+doc_70,MENTIONS,When
+doc_70,QUERY_TOPIC,Reviews
